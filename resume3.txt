@@ -1,0 +1,11 @@
+Name: Arjun
+
+Skills:
+Python
+SQL
+Power BI
+Excel
+Statistics
+
+Experience:
+Data Analyst Intern.

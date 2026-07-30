@@ -1,0 +1,12 @@
+Name: Rahul
+
+Skills:
+Python
+Machine Learning
+SQL
+Pandas
+NumPy
+Git
+
+Experience:
+Worked on AI projects.
